@@ -1,0 +1,14 @@
+# Machine Learning for Everybody
+
+This repository contains code and exercises from the "Machine Learning for Everybody" course by freeCodeCamp.org.
+
+**Tutorial Video:** https://www.youtube.com/watch?v=i_LwzRVP7bg
+
+## Overview
+A beginner-friendly introduction to machine learning concepts and implementations using Python. This project follows along with the freeCodeCamp tutorial to learn fundamental ML algorithms and techniques.
+
+## Setup
+1. Create virtual environment: `python -m venv venv`
+2. Activate virtual environment: `venv\Scripts\activate` (Windows) or `source venv/bin/activate` (Linux/Mac)
+3. Install dependencies: `pip install -r requirements.txt`
+4. Open `test.ipynb` in Jupyter Notebook to start learning
